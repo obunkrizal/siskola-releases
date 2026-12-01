@@ -1,11 +1,11 @@
 {
-    "version": "2.5.13",
-    "notes": "Pembaruan versi 2.5.13: Ukuran paket aplikasi lebih ringkas (47.69 MiB) dan pembaruan lebih bersih tanpa berkas pengembangan.",
-    "pub_date": "2026-12-01T16:38:47Z",
+    "version": "2.5.15",
+    "notes": "Pembaruan versi 2.5.15: Verifikasi pembaruan otomatis langsung dari menu Pembaruan Sistem melalui pusat rilis publik Siskola.",
+    "pub_date": "2026-12-01T17:32:53Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SmExREpBaitTWk5HRmFIYmxlTUJIS2hpOUJqUEpMN21rNVdQRlBLQ2lOamZuc2dCY1FuSmRFSU9YZFFEZm9ENnFUREp0a21JVE1ndXFtQjN4aFlJdmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzMTI2CWZpbGU6U2lza29sYV8yLjUuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xMwphV3F4RWkrRGc1cnRvYkFOUXBUeXpuSktwdzFZMWQ4QmpRV2xFeWpnQ1JGbGpQQi8razVyM3VZNEltMnRwbDM3VTByRXdsUHcwaTlQZWJmaUwydWVBUT09Cg==",
-            "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.13/Siskola_2.5.13_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SlYremsxTlFaeDNaVnFoN3pGTEk3REw4cVJJQnJURE1vYnpqWkFtSXF4dW1ESE12ZGUyR0VGbytHS1kyMU1oZTkxR0tpcmhKUGV2dEp4ZXRiRW8vdVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2MzczCWZpbGU6U2lza29sYV8yLjUuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNQp5ZW4xNXFybVFocmN2YVhWR1J0dGVNdXBmYTlWU0hvYUFTWHZUSFpuN2UxenhjS2l0a3NpVDA2VVJRdkIvbWVvTlFFWTdYMkxReURvMlUyUC9oYytEZz09Cg==",
+            "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.15/Siskola_2.5.15_x64-setup.exe"
         }
     }
 }
