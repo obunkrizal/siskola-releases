@@ -1,10 +1,10 @@
 {
     "version": "2.5.15",
     "notes": "Pembaruan versi 2.5.15: Verifikasi pembaruan otomatis langsung dari menu Pembaruan Sistem melalui pusat rilis publik Siskola.",
-    "pub_date": "2026-12-01T17:32:53Z",
+    "pub_date": "2026-12-01T18:07:50Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SlYremsxTlFaeDNaVnFoN3pGTEk3REw4cVJJQnJURE1vYnpqWkFtSXF4dW1ESE12ZGUyR0VGbytHS1kyMU1oZTkxR0tpcmhKUGV2dEp4ZXRiRW8vdVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2MzczCWZpbGU6U2lza29sYV8yLjUuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNQp5ZW4xNXFybVFocmN2YVhWR1J0dGVNdXBmYTlWU0hvYUFTWHZUSFpuN2UxenhjS2l0a3NpVDA2VVJRdkIvbWVvTlFFWTdYMkxReURvMlUyUC9oYytEZz09Cg==",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5Sldra0syZFp6enp0ZkN3MlR6NWhOMEVldUNzV1RXSEtIcVg1aEx3bVNiRTVleE5YalYxaWRNVEh5TGREUnU0ckgzTHAreUhyK0NqaG1Tc29iWDU1eXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ4NDcwCWZpbGU6U2lza29sYV8yLjUuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNQpzN0V4ZUljTjFmTE50RVdMRExtN0t6WjNVWXdsZWNoMEdESGNCMkZMZVpqMVR2R3BZVzIrQStNT2dMU0ZONjhFeHI4TWZGajExQXhMakMrclJiMElCUT09Cg==",
             "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.15/Siskola_2.5.15_x64-setup.exe"
         }
     }
