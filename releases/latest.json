@@ -1,11 +1,11 @@
 {
-    "version": "2.5.15",
-    "notes": "Pembaruan versi 2.5.15: Verifikasi pembaruan otomatis langsung dari menu Pembaruan Sistem melalui pusat rilis publik Siskola.",
-    "pub_date": "2026-12-01T18:07:50Z",
+    "version": "2.5.16",
+    "notes": "Pembaruan versi 2.5.16: Tambah 29 variasi preset ekstrakurikuler PAUD (Nasional & Jawa Barat) beserta filter pencarian, serta perbaikan stabilitas mesin aplikasi di Windows.",
+    "pub_date": "2026-12-02T06:35:15Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5Sldra0syZFp6enp0ZkN3MlR6NWhOMEVldUNzV1RXSEtIcVg1aEx3bVNiRTVleE5YalYxaWRNVEh5TGREUnU0ckgzTHAreUhyK0NqaG1Tc29iWDU1eXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ4NDcwCWZpbGU6U2lza29sYV8yLjUuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNQpzN0V4ZUljTjFmTE50RVdMRExtN0t6WjNVWXdsZWNoMEdESGNCMkZMZVpqMVR2R3BZVzIrQStNT2dMU0ZONjhFeHI4TWZGajExQXhMakMrclJiMElCUT09Cg==",
-            "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.15/Siskola_2.5.15_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SldORW5XSThxaHlFZnczUUYyM3pwdzM1MFowMnNORklnd2JINGlIbTBnbWdkaVl0TW9ncUdYUWxnNG5RWnJiekVVVE1EQ3Zwa2YxRmtHZDN0UzlFc2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkzMzE0CWZpbGU6U2lza29sYV8yLjUuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNgpPZDlKcVJQcVJPbGxRR3BReG8reTJMV3RnQWVMbVIrdEJ5STNTOEpNOUpjVXZZYUQ0VUVNNlhQMERaZmVXM1hJc1oyTURNRUdFTFZ4bitCZ3ROdkFBZz09Cg==",
+            "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.16/Siskola_2.5.16_x64-setup.exe"
         }
     }
 }
