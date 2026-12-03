@@ -1,11 +1,11 @@
 {
-    "version": "2.5.16",
-    "notes": "Pembaruan versi 2.5.16: Tambah 29 variasi preset ekstrakurikuler PAUD (Nasional & Jawa Barat) beserta filter pencarian, serta perbaikan stabilitas mesin aplikasi di Windows.",
-    "pub_date": "2026-12-02T06:35:15Z",
+    "version": "2.5.17",
+    "notes": "Pembaruan versi 2.5.17: Perbaikan cetak Cover/NISN (OpenSSL), validasi form Siswa & Guru, batas upload 512 MB, setup awal DB kosong, pengaturan pilih seeder Mode Full Demo, filter 7 kebiasaan, serta akses menu & reset untuk role Guru.",
+    "pub_date": "2026-12-03T07:15:23Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SldORW5XSThxaHlFZnczUUYyM3pwdzM1MFowMnNORklnd2JINGlIbTBnbWdkaVl0TW9ncUdYUWxnNG5RWnJiekVVVE1EQ3Zwa2YxRmtHZDN0UzlFc2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkzMzE0CWZpbGU6U2lza29sYV8yLjUuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNgpPZDlKcVJQcVJPbGxRR3BReG8reTJMV3RnQWVMbVIrdEJ5STNTOEpNOUpjVXZZYUQ0VUVNNlhQMERaZmVXM1hJc1oyTURNRUdFTFZ4bitCZ3ROdkFBZz09Cg==",
-            "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.16/Siskola_2.5.16_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SmVuaVRWUSs5WFdDSHplc21hNDhKTnF1RUlHb0xwMk9Bam5SUVduZWxIYTJhYWdtTXpRbEJUcGtCTzN3b3hLMTZnVGMzUkRFdUxROUlIU0R1VlJ1cnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyMTIzCWZpbGU6U2lza29sYV8yLjUuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNwo1WFhPY0JZdkpaenR1RExIZERmSHM5YVhrbUo0SnVnT0NOcStucitoM0tiUVhaWUU5MExsMFJFTlNyOHpnR04rbjI5OHltdmd1bGgxZGsvRUxpVHREQT09Cg==",
+            "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.17/Siskola_2.5.17_x64-setup.exe"
         }
     }
 }
