@@ -1,10 +1,10 @@
 {
     "version": "2.5.17",
-    "notes": "Pembaruan versi 2.5.17: Perbaikan cetak Cover/NISN (OpenSSL), validasi form Siswa & Guru, batas upload 512 MB, setup awal DB kosong, pengaturan pilih seeder Mode Full Demo, filter 7 kebiasaan, serta akses menu & reset untuk role Guru.",
-    "pub_date": "2026-12-03T07:15:23Z",
+    "notes": "Pembaruan versi 2.5.17: Perbaikan cetak Cover/NISN, validasi form Siswa & Guru, batas upload 512 MB, setup awal DB kosong, pengaturan pilih seeder Mode Full Demo, penyesuaian indikator usia 7 kebiasaan, preset 30 ekskul (termasuk Literasi), serta akses menu & reset untuk role Guru.",
+    "pub_date": "2026-12-03T07:46:53Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SmVuaVRWUSs5WFdDSHplc21hNDhKTnF1RUlHb0xwMk9Bam5SUVduZWxIYTJhYWdtTXpRbEJUcGtCTzN3b3hLMTZnVGMzUkRFdUxROUlIU0R1VlJ1cnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyMTIzCWZpbGU6U2lza29sYV8yLjUuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNwo1WFhPY0JZdkpaenR1RExIZERmSHM5YVhrbUo0SnVnT0NOcStucitoM0tiUVhaWUU5MExsMFJFTlNyOHpnR04rbjI5OHltdmd1bGgxZGsvRUxpVHREQT09Cg==",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SlJZdHNEK0dldFhmNHk4VzdtTDBsUVRrRmpTV05JZEFHaXQ4RGxBdVRQZS8vbU1PQ0RuV0VrR2kycWhkNXI4bXR2SjhIS3pxOEhvNjFNczRTUmpEUGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg0MDEzCWZpbGU6U2lza29sYV8yLjUuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNwppNkxkeTg5UjBjRGo4eVpzMVoyelU1QVR6aXd2V3pVbFkxVTRXSXBnQzQ4REs0dnZTUmFJMUh6UG93aFVmUGlhck9QUVR0VFdhYkcrb3YvVHFLaHFEQT09Cg==",
             "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.17/Siskola_2.5.17_x64-setup.exe"
         }
     }
