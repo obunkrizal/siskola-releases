@@ -1,11 +1,11 @@
 {
-    "version": "2.5.17",
-    "notes": "Pembaruan versi 2.5.17: Perbaikan cetak Cover/NISN, validasi form Siswa & Guru, batas upload 512 MB, setup awal DB kosong, pengaturan pilih seeder Mode Full Demo, penyesuaian indikator usia 7 kebiasaan, preset 30 ekskul (termasuk Literasi), serta akses menu & reset untuk role Guru.",
-    "pub_date": "2026-12-03T07:46:53Z",
+    "version": "2.5.18",
+    "notes": "Pembaruan penuh v2.5.18: Pengemasan Logo Sekolah & media di Master State (.zip) lintas perangkat, perbaikan hapus & upload dokumentasi Penilaian Harian (dukungan WebP, batas 3 file, proteksi media), auto-migration berbasis fingerprint saat update, pemicu Optimizer otomatis pasca update (hapus cleared.lock), serta pembaruan mesin desktop.",
+    "pub_date": "2026-12-04T14:05:00Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SlJZdHNEK0dldFhmNHk4VzdtTDBsUVRrRmpTV05JZEFHaXQ4RGxBdVRQZS8vbU1PQ0RuV0VrR2kycWhkNXI4bXR2SjhIS3pxOEhvNjFNczRTUmpEUGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg0MDEzCWZpbGU6U2lza29sYV8yLjUuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xNwppNkxkeTg5UjBjRGo4eVpzMVoyelU1QVR6aXd2V3pVbFkxVTRXSXBnQzQ4REs0dnZTUmFJMUh6UG93aFVmUGlhck9QUVR0VFdhYkcrb3YvVHFLaHFEQT09Cg==",
-            "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.17/Siskola_2.5.17_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVWTUplTnV5SllrbzV2NVMrV29OWVN2dTNnWUFJRVRSVG1vUmFQbEU2bE16cnk3UVpqMm1IN1Nod2V4c2RCa21pL0dBZkVHSVVLZlZJcUY1ejM3SCs5VDhiL3doT1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkyNTY3CWZpbGU6U2lza29sYV8yLjUuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4xOApXNktWVW5yY3VLd0taMnRRTi9zUThOb0FRZkR3V3NlbGl1K3pqdUFpcDdDbS9kZmJzSUNlTFk0K2JvV0Y5S25RSmlaQS9IbWNlMDZ6Z2JmLzRRNlRCdz09Cg==",
+            "url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.18/Siskola_2.5.18_x64-setup.exe"
         }
     }
 }
