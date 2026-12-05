@@ -1,0 +1,8 @@
+{
+  "version": "2.5.18.2",
+  "tag_name": "v2.5.18.2",
+  "name": "Siskola Patch 2.5.18.2",
+  "notes": "Penyempurnaan rekonsiliasi migrasi saat instalasi dan pembaruan, pemetaan kelas pada impor siswa, serta kebersihan paket patch.",
+  "published_at": "2026-12-05T17:15:34Z",
+  "download_url": "https://github.com/obunkrizal/siskola-releases/releases/download/v2.5.18.2/siskola-patch-v2.5.18.2.zip"
+}
